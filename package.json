@@ -1,0 +1,15 @@
+{
+  "dependencies": {
+    "express": "^4.19.2"
+  },
+  "description": "Site + sistema de agendamento da Barbearia Leo Du Corte (prévia)",
+  "engines": {
+    "node": ">=18"
+  },
+  "main": "server.js",
+  "name": "leo-du-corte",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "version": "1.0.0"
+}
